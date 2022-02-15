@@ -56,7 +56,7 @@ on init
 on enable-low-power
     # zram
     write /proc/sys/vm/page-cluster 0
-    write /sys/kernel/mm/swap/vma_ra_enabled true
+    write /sys/kernel/mm/swap/vma_ra_enabled false
     write /sys/block/zram0/comp_algorithm lz4
     swapon_all /vendor/etc/fstab.mt6893
 
@@ -90,7 +90,6 @@ on enable-low-power
 
     # Reclaim tuning
     write /proc/sys/vm/watermark_scale_factor 10
-    write /proc/sys/vm/vfs_cache_pressure 100
 
     # GED tuning
     write /sys/kernel/ged/hal/dvfs_margin_value 130

@@ -57,3 +57,4 @@ product                                                /product                 
 /dev/block/by-name/dtbo                                /dtbo                           emmc        defaults             defaults
 /dev/block/by-name/otp                                 /otp                            emmc        defaults             defaults
 /dev/block/by-name/vbmeta                              /vbmeta                         emmc        defaults             defaults
+/dev/block/zram0                                       none                            swap        defaults             zramsize=55%
