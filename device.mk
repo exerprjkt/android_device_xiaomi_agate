@@ -23,8 +23,10 @@ $(call soong_config_set_bool,libion,legacy_impl,true)
 
 # Boot control HAL
 PRODUCT_PACKAGES += \
-    com.android.hardware.boot \
-    android.hardware.boot-service.default_recovery
+    android.hardware.boot@1.2-mtkimpl \
+    android.hardware.boot@1.2-mtkimpl.recovery \
+    android.hardware.boot@1.2-service \
+    bootctl
 
 PRODUCT_PACKAGES += \
     create_pl_dev \
