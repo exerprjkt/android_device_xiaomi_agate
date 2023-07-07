@@ -77,6 +77,8 @@ TARGET_USERIMAGES_USE_F2FS := true
 # Security patch level
 VENDOR_SECURITY_PATCH := 2025-07-01
 
+# RIL
+ENABLE_VENDOR_RIL_SERVICE := true
 
 # Verified Boot
 BOARD_AVB_ENABLE := true
