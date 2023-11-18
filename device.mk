@@ -352,8 +352,8 @@ PRODUCT_PACKAGES += \
     wpa_supplicant \
     hostapd
 
-PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/configs/wifi/wpa_supplicant.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/wpa_supplicant.conf
+PRODUCT_PACKAGES += \
+    wpa_supplicant.conf
 
 # Inherit the proprietary files
 $(call inherit-product, vendor/xiaomi/agate/agate-vendor.mk)
