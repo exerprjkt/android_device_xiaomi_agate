@@ -9,11 +9,13 @@ DEVICE_PATH := device/xiaomi/agate
 AB_OTA_UPDATER := true
 AB_OTA_PARTITIONS += \
     boot \
-    system \
     product \
-    vendor \
+    system \
+    system_ext \
+    vbmeta \
     vbmeta_system \
-    vbmeta_vendor
+    vbmeta_vendor \
+    vendor
 BOARD_USES_RECOVERY_AS_BOOT := true
 
 # Architecture
