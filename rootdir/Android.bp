@@ -282,7 +282,8 @@ prebuilt_etc {
 
 // fstab
 prebuilt_etc {
-    name: "fstab.emmc",
-    src: "etc/fstab.emmc",
+    name: "fstab.mt6893",
+    src: "etc/fstab.mt6893",
+    ramdisk_available: true,
     vendor: true,
 }
