@@ -83,7 +83,8 @@ PRODUCT_PACKAGES += \
     xmirtest.sh \
 
 PRODUCT_PACKAGES += \
-    fstab.emmc \
+    fstab.mt6893 \
+    fstab.mt6893.ramdisk \
     factory_init.connectivity.common.rc \
     factory_init.connectivity.rc \
     factory_init.project.rc \
@@ -109,9 +110,6 @@ PRODUCT_PACKAGES += \
     multi_init.rc \
     init.recovery.hardware.rc \
     init.recovery.mt6893.rc \
-
-PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/rootdir/etc/fstab.emmc:$(TARGET_VENDOR_RAMDISK_OUT)/first_stage_ramdisk/fstab.emmc
 
 # Shims
 PRODUCT_PACKAGES += \
