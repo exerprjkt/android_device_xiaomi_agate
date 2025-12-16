@@ -10,3 +10,6 @@ type vendor_sysfs_gpu, fs_type, sysfs_type;
 
 # Power
 type vendor_touchfeature_device, dev_type;
+
+# Triggers
+type vendor_gamekey_device, dev_type;
