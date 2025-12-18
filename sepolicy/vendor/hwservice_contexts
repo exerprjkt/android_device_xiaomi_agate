@@ -8,3 +8,12 @@ vendor.xiaomi.hardware.fx.tunnel::IMiFxTunnel                                   
 
 # Sensors
 vendor.xiaomi.hardware.citsensorservice::ICitSensorService                           u:object_r:vendor_hal_citsensorservice_xiaomi_hwservice:s0
+
+# Mfido
+vendor.xiaomi.hardware.mfidoca::IFidoService                                         u:object_r:hal_mfidoca_hwservice:s0
+
+# Mlipay
+vendor.xiaomi.hardware.mlipay::IMlipayService                                        u:object_r:hal_mlipay_hwservice:s0
+
+# Mtdservice
+vendor.xiaomi.hardware.mtdservice::IMTService                                        u:object_r:hal_mtdservice_hwservice:s0
