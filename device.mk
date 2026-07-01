@@ -18,6 +18,9 @@ $(call inherit-product, frameworks/native/build/phone-xhdpi-6144-dalvik-heap.mk)
 # Inherit virtual_ab_ota product
 $(call inherit-product, $(SRC_TARGET_DIR)/product/virtual_ab_ota.mk)
 
+# Use the legacy ION implementation required by the MT6893 vendor blobs.
+$(call soong_config_set_bool,libion,legacy_impl,true)
+
 # Boot control HAL
 PRODUCT_PACKAGES += \
     com.android.hardware.boot \
