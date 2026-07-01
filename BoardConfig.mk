@@ -120,6 +120,9 @@ VENDOR_SECURITY_PATCH := $(BOOT_SECURITY_PATCH)
 # RIL
 ENABLE_VENDOR_RIL_SERVICE := true
 
+# SEPolicy
+include device/lineage/sepolicy/libion/sepolicy.mk
+
 # Verified Boot
 BOARD_AVB_ENABLE := true
 BOARD_AVB_ALGORITHM := SHA256_RSA2048
