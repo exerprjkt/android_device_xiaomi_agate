@@ -21,6 +21,9 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/virtual_ab_ota.mk)
 # GAPPS
 $(call inherit-product-if-exists, vendor/gapps/arm64/arm64-vendor.mk)
 
+# Use the legacy ION implementation required by the MT6893 vendor blobs.
+$(call soong_config_set_bool,libion,legacy_impl,true)
+
 # Boot control HAL
 PRODUCT_PACKAGES += \
     com.android.hardware.boot \
