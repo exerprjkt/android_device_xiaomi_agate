@@ -355,6 +355,7 @@ PRODUCT_PACKAGES += \
 
 # Graphics
 PRODUCT_PACKAGES += \
+    libOpenCL \
     libgpud_shim
 
 # Inherit the proprietary files
