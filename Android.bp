@@ -37,3 +37,19 @@ cc_library_shared {
         "-Werror",
     ],
 }
+
+cc_library_shared {
+    name: "libOpenCL",
+    vendor: true,
+    srcs: [
+        "shims/opencl/opencl_shim.c",
+        "shims/opencl/stubs.S",
+    ],
+    shared_libs: ["liblog"],
+    cflags: [
+        "-Wall",
+        "-Werror",
+        "-Wno-unused-parameter",
+        "-mno-outline-atomics",
+    ],
+}
