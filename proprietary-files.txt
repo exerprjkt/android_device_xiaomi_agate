@@ -843,7 +843,7 @@ vendor/lib64/mt6893/arm.graphics-V5-ndk.so;SYMLINK=vendor/lib64/arm.graphics-V5-
 vendor/lib64/mt6893/libarm_egl_properties_sysprop.so;SYMLINK=vendor/lib64/libarm_egl_properties_sysprop.so|260cb14856e9e1e19cd707088373947e8bd37b32
 vendor/lib64/mt6893/libarm_gralloc_properties_sysprop.so;SYMLINK=vendor/lib64/libarm_gralloc_properties_sysprop.so|fb17db02afd034c6b08dfa4b18463559de6deb65
 vendor/lib64/mt6893/libarm_mali_config_sysprops.so;SYMLINK=vendor/lib64/libarm_mali_config_sysprops.so|48a5d794603ac52616763d26c211a6019fc1e0a0
-vendor/lib64/libOpenCL.so:vendor/lib64/libOpenCL_real.so;FIX_SONAME|e8814e2bafc5afb9d8d52a6db38f16ed892cdd31|a488bd4dd280f4593d4c90a4eeaa0a1666d3a189
+vendor/lib64/libOpenCL.so:vendor/lib64/libOpenCL_real.so;FIX_SONAME|e8814e2bafc5afb9d8d52a6db38f16ed892cdd31|4b297b5b2ea2c9da77aa25769876548172c3524a
 vendor/lib64/libgralloc_extra.so
 vendor/lib64/libgralloc_metadata.so
 vendor/lib64/libgralloctypes_mtk.so
