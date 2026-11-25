@@ -18,3 +18,12 @@ ro.vendor.mtk_gwsd_support=1
 ro.vendor.mtk_power_off_alarm_test=1
 vendor.debug.sf.cpupolicy=0
 
+# ZRAM
+mmd.zram.enabled=true
+mmd.zram.size=55%
+mmd.zram.comp_algorithm=lz4
+mmd.zram.writeback.enabled=true
+mmd.zram.writeback.device_size=536870912
+mmd.zram.writeback.huge_idle.enabled=false
+mmd.zram.writeback.idle.enabled=false
+
