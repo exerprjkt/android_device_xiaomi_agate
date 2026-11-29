@@ -1,0 +1,14 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_library_shared {
+    name: "libgpud_shim",
+    vendor: true,
+    srcs: ["gpud_shim.c"],
+    cflags: [
+        "-Wall",
+        "-Werror",
+    ],
+}

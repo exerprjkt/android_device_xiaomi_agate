@@ -353,5 +353,9 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     wpa_supplicant.conf
 
+# Graphics
+PRODUCT_PACKAGES += \
+    libgpud_shim
+
 # Inherit the proprietary files
 $(call inherit-product, vendor/xiaomi/agate/agate-vendor.mk)
