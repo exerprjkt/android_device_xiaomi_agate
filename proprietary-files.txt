@@ -1095,7 +1095,7 @@ vendor/lib64/APUWareApusysServer.so
 vendor/lib64/APUWareHmpServer.so
 vendor/lib64/APUWareUtilsServer.so
 vendor/lib64/APUWareXrpServer_v2.so
-vendor/lib64/libOpenCL.so:vendor/lib64/libOpenCL_real.so;FIX_SONAME|4b297b5b2ea2c9da77aa25769876548172c3524a
+vendor/lib64/libOpenCL.so
 vendor/lib64/libaiselector_cust.so
 vendor/lib64/libapu_mdw.so
 vendor/lib64/libapu_mdw_batch.so
