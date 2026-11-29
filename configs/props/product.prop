@@ -29,7 +29,6 @@ debug.sf.disable_backpressure=1
 dalvik.vm.background-dex2oat-cpu-set=0,1,2,3
 dalvik.vm.boot-dex2oat-cpu-set=0,1,2,3
 dalvik.vm.image-dex2oat-cpu-set=0,1,2,3
-dalvik.vm.ps-min-first-save-ms=8000
 persist.sys.brightmillet.enable=true
 persist.sys.launch_response_optimization.enable=true
 persist.sys.mdlog_dumpback=2
