@@ -1,0 +1,19 @@
+# Audio
+ro.vendor.audio.ring.filter=false
+
+# Bluetooth
+persist.vendor.bt.a2dp.samplerate=true
+
+# Miscellaneous
+persist.vendor.mdlog.max_dump_file_count=10,*.muxz,*.bin
+persist.vendor.mdlog.need_dump=1
+persist.vendor.vonr_setting_support=1
+ro.display.screen_type=1
+ro.netflix.channel=004ee050-1a17-11e9-bb61-6f1da27fb55b
+ro.netflix.signup=1
+ro.product.cpu.pagesize.max=4096
+ro.vendor.client_handle_colorTransform=true
+ro.vendor.mtk_gwsd_support=1
+ro.vendor.mtk_power_off_alarm_test=1
+vendor.debug.sf.cpupolicy=0
+

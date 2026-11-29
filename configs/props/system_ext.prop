@@ -1,0 +1,7 @@
+# Display
+ro.surface_flinger.supports_background_blur=1
+
+# Miscellaneous
+ro.malloc.impl=jemalloc
+ro.support_one_handed_mode=true
+
