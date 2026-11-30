@@ -115,10 +115,9 @@ persist.vendor.radio.mtk_ps3_rat=G
 persist.vendor.radio.smart.data.switch=1
 ro.telephony.default_network=33,33,33,33
 ro.telephony.iwlan_operation_mode=AP-assisted
-ro.vendor.mtk_protocol1_rat_config=N/Lf/Lt/W/G
-ro.vendor.mtk_ps1_rat=N/Lf/Lt/W/G
+ro.telephony.sim.count=2
+telephony.active_modems.max_count=2
 telephony.lteOnCdmaDevice=1
-import /vendor/etc/rsc/${ro.boot.rsc}/ro.prop
 
 # Touch (Xiaomi)
 ro.vendor.touchfeature.type=51
@@ -166,7 +165,6 @@ persist.vendor.mtk_wfc_support=1
 persist.vendor.vilte_support=1
 persist.vendor.viwifi_support=1
 persist.vendor.volte_support=1
-persist.vendor.vonr_setting_support=1
 persist.vendor.wifienhancelog=1
 ro.config.media_vol_default=10
 ro.config.vc_call_vol_default=4
@@ -255,6 +253,8 @@ ro.vendor.mtk_ovl_bringup=0
 ro.vendor.mtk_pq_color_mode=3
 ro.vendor.mtk_pq_support=2
 ro.vendor.mtk_prefer_64bit_proc=0
+ro.vendor.mtk_protocol1_rat_config=N/C/Lf/Lt/W/G
+ro.vendor.mtk_ps1_rat=N/C/Lf/Lt/W/G
 ro.vendor.mtk_ril_mode=c6m_1rild
 ro.vendor.mtk_rild_read_imsi=1
 ro.vendor.mtk_sec_video_path_support=1
@@ -305,6 +305,9 @@ ro.vendor.pq.mtk_ultra_dimming_support=1
 ro.vendor.pq.mtk_ultra_resolution_support=1
 ro.vendor.pq.mtk_video_transition=0
 ro.vendor.pref_scale_enable_cfg=1
+ro.vendor.radio.5g=3
+ro.vendor.radio.features_common=2
+ro.vendor.radio.max.multisim=dsds
 ro.vendor.rc=/vendor/etc/init/hw/
 ro.vendor.se.type=HCE,UICC
 ro.vendor.sim_me_lock_mode=3
@@ -357,6 +360,3 @@ vendor.hbm.enable=true
 vendor.mtk.camera.app.fd.video=1
 vendor.mtk.vdec.waitkeyframeforplay=9
 
-# SKU properties
-ro.product.property_source_order=odm,vendor,product,system
-import /vendor/${ro.boot.product.hardware.sku}.build.prop
