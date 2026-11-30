@@ -56,3 +56,5 @@ vendor.mtk_thumbnail_optimization=true
 vendor.rild.libargs=-d /dev/ttyC0
 vendor.rild.libpath=mtk-ril.so
 
+# BPF
+ro.bpf.kver_override=5.10.239
