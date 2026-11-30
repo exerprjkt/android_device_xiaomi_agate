@@ -1,18 +1,13 @@
-# MTK project .rc configure
-import /vendor/etc/init/hw/vendor.mi.secure_element@1.0-service.rc
-import /vendor/etc/init/hw/vendor.mi.secure_element@1.2-service.rc
-import /vendor/etc/init/hw/init.mi_thermald.rc
-import /vendor/etc/init/hw/init.stnfc.rc
-import /product/etc/init/hw/init.stnfc.rc
-
 import /vendor/etc/init/init.batterysecret.rc
-import /vendor/etc/init/init.charge_logger.rc
-import /vendor/etc/init/init.mishow.ctl.rc
 
 on init
     mkdir /mnt/media_rw/usbotg 0700 media_rw media_rw
     mkdir /storage/usbotg 0700 root root
     write /sys/module/musb_hdrc/parameters/mu3d_force_on 1
+
+    # Set xiaomi touch permissions
+    chown system system /dev/xiaomi-touch
+    chmod 0660 /dev/xiaomi-touch
 
 on post-fs-data
     mkdir /data/vendor/wlan_logs 0777 root shell
@@ -54,22 +49,6 @@ on post-fs-data
     chmod 0660 /dev/spm
     chown system system /dev/spm
 
-
-on init
-    # Refer to http://source.android.com/devices/tech/storage/index.html
-    # It said, "Starting in Android 4.4, multiple external storage devices are surfaced to developers through
-    #           Context.getExternalFilesDirs(), Context.getExternalCacheDirs(), and Context.getObbDirs().
-    #           External storage devices surfaced through these APIs must be a semi-permanent part of the device (such as an SD card slot in a battery compartment).
-    #           Developers expect data stored in these locations to be available over long periods of time."
-    # Therefore, if the target doesn't support sd hot-plugging (Ex: the SD card slot in a battery compartment), we need to export SECONDARY_STORAGE in 'boot' section
-    #
-    # export SECONDARY_STORAGE /storage/sdcard1
-
-service fuse_usbotg /system/bin/sdcard -u 1023 -g 1023 -w 1023 -d /mnt/media_rw/usbotg /storage/usbotg
-    class late_start
-    disabled
-
-
 #copy JIIGAN bokeh model
 on property:sys.boot_completed=1
     mkdir /data/vendor/camera/jiiganmodel 0777 cameraserver audio
@@ -94,20 +73,7 @@ on property:sys.boot_completed=1
     chown cameraserver audio  /data/vendor/camera/jiiganmodel/dof_model/capture_policy
     chmod 0777 /data/vendor/camera/jiiganmodel/dof_model/capture_policy
 
-service vendor_tcpdump /vendor/bin/tcpdump -i any -W 3 -C 5 -s 134 -w /data/vendor/wlan_logs/tcpdump.pcap
-       class main
-       user root
-       group root wifi
-       disabled
-       oneshot
-
-on property:sys.user.0.ce_available=true && property:ro.debuggable=1
-    start vendor_tcpdump
-
-
 service mi_thermald /system/vendor/bin/mi_thermald
     class main
     user root
     group system
-    seclabel u:r:mi_thermald:s0
-
