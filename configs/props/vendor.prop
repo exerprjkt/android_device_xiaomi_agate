@@ -360,3 +360,6 @@ vendor.hbm.enable=true
 vendor.mtk.camera.app.fd.video=1
 vendor.mtk.vdec.waitkeyframeforplay=9
 
+# SKU properties
+ro.product.property_source_order=odm,vendor,product,system
+import /vendor/${ro.boot.product.hardware.sku}.build.prop
