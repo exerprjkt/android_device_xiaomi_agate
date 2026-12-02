@@ -393,6 +393,7 @@ PRODUCT_PACKAGES += \
     android.hardware.wifi-service \
     wlan_assistant \
     wpa_supplicant \
+    wpa_supplicant.conf \
     hostapd
 
 PRODUCT_COPY_FILES += \
