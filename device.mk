@@ -54,6 +54,7 @@ $(call soong_config_set_bool,android_hardware_audio,skip_speaker_layout_channel_
 $(call soong_config_set_bool,android_hardware_mediatek_usb,audio_accessory_supported,true)
 
 PRODUCT_PACKAGES += \
+    android.hardware.audio@7.0-impl:32 \
     android.hardware.audio.effect@7.0-impl:32 \
     android.hardware.soundtrigger@2.3-impl:32 \
     android.hardware.audio.service
