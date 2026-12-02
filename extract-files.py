@@ -54,7 +54,7 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/lib64/libmtkcam_featurepolicy.so': blob_fixup()
         .binary_regex_replace(b'\xE8\x87\x40\xB9', b'\x28\x02\x80\x52'),
 
-    ('vendor/bin/mnld', 'vendor/lib/libaalservice.so', 'vendor/lib64/libaalservice.so'): blob_fixup()
+    ('vendor/lib/libaalservice.so', 'vendor/lib64/libaalservice.so'): blob_fixup()
         .replace_needed('libsensorndkbridge.so', 'android.hardware.sensors@1.0-convert-shared.so'),
 
     ('vendor/bin/hw/android.hardware.gnss-service.mediatek', 'vendor/lib64/hw/android.hardware.gnss-impl-mediatek.so'): blob_fixup()
@@ -78,7 +78,8 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('libalsautils.so', 'libalsautils-v31.so')
         .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so'),
 
-    'vendor/lib64/mt6893/libmnl.so': blob_fixup()
+    'vendor/lib64/libmnl_mtk.so': blob_fixup()
+        .fix_soname()
         .add_needed('libcutils.so'),
 
     'vendor/lib/librt_extamp_intf.so': blob_fixup()
@@ -96,6 +97,10 @@ blob_fixups: blob_fixups_user_type = {
 
     ('vendor/lib64/mt6893/libcam.hal3a.v3.so', 'vendor/lib64/hw/hwcomposer.mt6893.so'): blob_fixup()
         .add_needed('libprocessgroup_shim.so'),
+
+    'vendor/bin/mnld': blob_fixup()
+        .replace_needed('libmnl.so', 'libmnl_mtk.so')
+        .replace_needed('libsensorndkbridge.so', 'android.hardware.sensors@1.0-convert-shared.so'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
