@@ -7,3 +7,5 @@ allow mtk_hal_camera vendor_camera_data_file:dir rw_dir_perms;
 allow mtk_hal_camera vendor_camera_data_file:file create_file_perms;
 
 hal_client_domain(mtk_hal_camera, hal_mtk_mmagent)
+
+allow mtk_hal_camera proc_stat:file r_file_perms;
