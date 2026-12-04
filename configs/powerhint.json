@@ -2,7 +2,9 @@
   "Nodes": [
     {
       "Name": "GpuPwrLevel",
-      "Path": "/sys/kernel/ged/hal/custom_boost_gpu_freq",
+      "Paths": [
+        "/sys/kernel/ged/hal/custom_boost_gpu_freq"
+      ],
       "Values": [
         "40",
         "39",
@@ -47,11 +49,13 @@
         "0"
       ],
       "ResetOnInit": true,
-      "DefaultIndex": 0,
+      "DefaultIndex": 0
     },
     {
       "Name": "CPULittleClusterMaxFreq",
-      "Path": "/sys/devices/system/cpu/cpufreq/policy0/scaling_max_freq",
+      "Paths": [
+        "/sys/devices/system/cpu/cpufreq/policy0/scaling_max_freq"
+      ],
       "Values": [
         "9999999",
         "2000000",
@@ -76,7 +80,9 @@
     },
     {
       "Name": "CPULittleClusterMinFreq",
-      "Path": "/sys/devices/system/cpu/cpufreq/policy0/scaling_min_freq",
+      "Paths": [
+        "/sys/devices/system/cpu/cpufreq/policy0/scaling_min_freq"
+      ],
       "Values": [
         "9999999",
         "2000000",
@@ -94,13 +100,15 @@
         "750000",
         "675000",
         "600000",
-        "500000",
+        "500000"
       ],
       "ResetOnInit": true
     },
     {
       "Name": "CPUBigClusterMaxFreq",
-      "Path": "/sys/devices/system/cpu/cpufreq/policy4/scaling_max_freq",
+      "Paths": [
+        "/sys/devices/system/cpu/cpufreq/policy4/scaling_max_freq"
+      ],
       "Values": [
         "9999999",
         "2600000",
@@ -125,7 +133,9 @@
     },
     {
       "Name": "CPUBigClusterMinFreq",
-      "Path": "/sys/devices/system/cpu/cpufreq/policy4/scaling_min_freq",
+      "Paths": [
+        "/sys/devices/system/cpu/cpufreq/policy4/scaling_min_freq"
+      ],
       "Values": [
         "9999999",
         "2600000",
@@ -143,13 +153,15 @@
         "1046000",
         "902000",
         "700000",
-        "437000",
+        "437000"
       ],
       "ResetOnInit": true
     },
     {
       "Name": "CPUPrimeClusterMaxFreq",
-      "Path": "/sys/devices/system/cpu/cpufreq/policy7/scaling_max_freq",
+      "Paths": [
+        "/sys/devices/system/cpu/cpufreq/policy7/scaling_max_freq"
+      ],
       "Values": [
         "9999999",
         "3000000",
@@ -174,7 +186,9 @@
     },
     {
       "Name": "CPUPrimeClusterMinFreq",
-      "Path": "/sys/devices/system/cpu/cpufreq/policy7/scaling_min_freq",
+      "Paths": [
+        "/sys/devices/system/cpu/cpufreq/policy7/scaling_min_freq"
+      ],
       "Values": [
         "9999999",
         "3000000",
@@ -192,13 +206,15 @@
         "1258000",
         "1108000",
         "921000",
-        "659000",
+        "659000"
       ],
       "ResetOnInit": true
     },
     {
       "Name": "GPUSchedMode",
-      "Path": "/sys/devices/platform/13000000.mali/js_ctx_scheduling_mode",
+      "Paths": [
+        "/sys/devices/platform/13000000.mali/js_ctx_scheduling_mode"
+      ],
       "Values": [
         "0",
         "1"
@@ -208,7 +224,9 @@
     },
     {
       "Name": "GPUSchedPeriod",
-      "Path": "/sys/devices/platform/13000000.mali/js_scheduling_period",
+      "Paths": [
+        "/sys/devices/platform/13000000.mali/js_scheduling_period"
+      ],
       "Values": [
         "100",
         "75",
@@ -220,7 +238,9 @@
     },
     {
       "Name": "GPUDVFSInterval",
-      "Path": "/sys/devices/platform/13000000.mali/dvfs_period",
+      "Paths": [
+        "/sys/devices/platform/13000000.mali/dvfs_period"
+      ],
       "Values": [
         "100",
         "75",
@@ -232,7 +252,9 @@
     },
     {
       "Name": "GPUBlockBoost",
-      "Path": "/sys/kernel/ged/hal/gpu_boost_level",
+      "Paths": [
+        "/sys/kernel/ged/hal/gpu_boost_level"
+      ],
       "Values": [
         "100",
         "80",
@@ -247,7 +269,9 @@
     },
     {
       "Name": "DRAMOppMin",
-      "Path": "/proc/perfmgr/boost_ctrl/dram_ctrl/ddr",
+      "Paths": [
+        "/proc/perfmgr/boost_ctrl/dram_ctrl/ddr"
+      ],
       "Values": [
         "1",
         "-1"
@@ -256,7 +280,9 @@
     },
     {
       "Name": "CCIFreqMode",
-      "Path": "/proc/cpufreq/cpufreq_cci_mode",
+      "Paths": [
+        "/proc/cpufreq/cpufreq_cci_mode"
+      ],
       "Values": [
         "1",
         "0"
@@ -266,7 +292,9 @@
     },
     {
       "Name": "SchedBoost",
-      "Path": "/proc/perfmgr/boost_ctrl/eas_ctrl/sched_boost",
+      "Paths": [
+        "/proc/perfmgr/boost_ctrl/eas_ctrl/sched_boost"
+      ],
       "Values": [
         "1",
         "0"
@@ -275,19 +303,23 @@
     },
     {
       "Name": "FGUclampMin",
-      "Path": "/dev/cpuctl/foreground/cpu.uclamp.min",
+      "Paths": [
+        "/dev/cpuctl/foreground/cpu.uclamp.min"
+      ],
       "Values": [
         "100",
         "60",
         "50",
         "30",
-        "15",
+        "15"
       ],
       "ResetOnInit": true
     },
     {
       "Name": "TAUclampMin",
-      "Path": "/dev/cpuctl/top-app/cpu.uclamp.min",
+      "Paths": [
+        "/dev/cpuctl/top-app/cpu.uclamp.min"
+      ],
       "Values": [
         "100",
         "90",
@@ -297,13 +329,15 @@
         "50",
         "40",
         "30",
-        "10",
+        "10"
       ],
       "ResetOnInit": true
     },
     {
       "Name": "PowerHALRenderingState",
-      "Path": "vendor.powerhal.rendering",
+      "Paths": [
+        "vendor.powerhal.rendering"
+      ],
       "Values": [
         "EXPENSIVE_RENDERING",
         ""
