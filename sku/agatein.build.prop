@@ -4,5 +4,4 @@ ro.product.vendor.name=agatein
 ro.product.vendor.device=agatein
 ro.product.vendor.brand=Xiaomi
 ro.product.vendor.model=21081111TI
-ro.product.vendor.marketname=Xiaomi 11T
 # end sku build properties

@@ -4,5 +4,4 @@ ro.product.vendor.name=agate
 ro.product.vendor.device=agate
 ro.product.vendor.brand=Xiaomi
 ro.product.vendor.model=21081111RG
-ro.product.vendor.marketname=Xiaomi 11T
 # end sku build properties
