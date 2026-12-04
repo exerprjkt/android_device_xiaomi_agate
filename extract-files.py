@@ -74,6 +74,9 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/etc/init/init.batterysecret.rc': blob_fixup()
         .regex_replace(r'(?m)^.*seclabel u:r:batterysecret:s0.*\n?', ''),
 
+    'vendor/lib/hw/android.hardware.audio@7.0-impl-mediatek.so': blob_fixup()
+        .replace_needed('android.hardware.audio@7.0-util.so', 'android.hardware.audio@7.0-util-v34.so'),
+
     'vendor/lib/hw/audio.primary.mt6893.so': blob_fixup()
         .replace_needed('libalsautils.so', 'libalsautils-v31.so')
         .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so'),
