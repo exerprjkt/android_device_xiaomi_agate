@@ -85,6 +85,7 @@ ro.vendor.fps.switch.default=true
 ro.vendor.hbm_backlight.enable=true
 ro.vendor.histogram.enable=false
 ro.vendor.whitepoint_calibration_enable=false
+vendor.powerhal.disp.idle_support=false
 
 # DRM
 drm.service.enabled=true
