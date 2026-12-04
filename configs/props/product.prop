@@ -12,6 +12,7 @@ ro.display.screen_type=1
 ro.netflix.channel=004ee050-1a17-11e9-bb61-6f1da27fb55b
 ro.netflix.signup=1
 ro.product.cpu.pagesize.max=4096
+ro.product.mod_device=agate_global
 ro.vendor.client_handle_colorTransform=true
 ro.vendor.mtk_gwsd_support=1
 ro.vendor.mtk_power_off_alarm_test=1

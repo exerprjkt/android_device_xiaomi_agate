@@ -1,8 +1,6 @@
 # Audio
 aaudio.mmap_exclusive_policy=2
 aaudio.mmap_policy=2
-persist.audio.button_jack.profile=volume
-persist.audio.button_jack.switch=0
 persist.vendor.audio.misound.disable=true
 ro.audio.monitorRotation=true
 ro.vendor.audio.5k=true
@@ -179,11 +177,7 @@ ro.hardware.gatekeeper=beanpod
 ro.hardware.hwcomposer=mtk_common
 ro.hardware.kmsetkey=beanpod
 ro.hardware.wechat=beanpod
-ro.mtk_cam_dualzoom_support=1
-ro.mtk_cam_stereo_camera_support=1
-ro.mtk_key_manager_support=1
 ro.oem_unlock_supported=1
-ro.product.mod_device=agate_global
 ro.soc.manufacturer=Mediatek
 ro.soc.model=MT6893
 ro.vendor.all_modes.colorpick_adjust=true
