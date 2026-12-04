@@ -4,9 +4,9 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_agate.mk
+    $(LOCAL_DIR)/custom_agate.mk
 
 COMMON_LUNCH_CHOICES := \
-    lineage_agate-user \
-    lineage_agate-userdebug \
-    lineage_agate-eng
+    custom_agate-user \
+    custom_agate-userdebug \
+    custom_agate-eng
