@@ -1,0 +1,2 @@
+dontaudit rild default_prop:file r_file_perms;
+dontaudit rild default_prop:property_service set;
