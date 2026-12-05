@@ -60,3 +60,6 @@ vendor.mtk_thumbnail_optimization=true
 
 # BPF
 ro.bpf.kver_override=5.10.239
+
+# PixelOS
+ro.pixelos.maintainer=exerczz1
