@@ -57,6 +57,7 @@ vendor/lib/vendor.mediatek.hardware.audio@7.1.so
 vendor/lib64/libnotifyaudiohal.so;FIX_SONAME
 
 # Audio Configs
+vendor/etc/audio_device.xml
 vendor/etc/audio_param/AudioParamOptions.xml
 vendor/etc/audio_param/AudioParamOptions_vext.xml
 vendor/etc/audio_param/BtInfo_AudioParam.xml
@@ -172,8 +173,10 @@ vendor/etc/audio_param/VoWMicSetting_AudioParam.xml
 vendor/etc/audio_param/VoWMicSetting_ParamUnitDesc.xml
 vendor/etc/audio_param/VoWVoiceCommand_AudioParam.xml
 vendor/etc/audio_param/VoWVoiceCommand_ParamUnitDesc.xml
+vendor/etc/aurisys_config_hifi3.xml
 vendor/etc/aurisys_param/FV-SAM-MTKXX.dat
 vendor/etc/aurisys_param/Speech_AudioParam.xml
+vendor/etc/usb_audio_accessory_only_policy_configuration.xml
 
 # Bluetooth
 vendor/firmware/BT_FW.cfg
@@ -902,6 +905,7 @@ vendor/etc/mdss_dsi_k11t_42_02_0a_dsc_cmd_mi.xml
 vendor/bin/hw/vendor.dolby.hardware.dms@2.0-service
 vendor/etc/dolby/dax-default.xml
 vendor/etc/init/vendor.dolby.hardware.dms@2.0-service.rc
+vendor/etc/media_codecs_dolby_audio.xml
 vendor/etc/vintf/manifest/manifest_vendor.dolby.hardware.dms.xml
 vendor/lib/libdapparamstorage.so
 vendor/lib/libdeccfg.so
@@ -1008,6 +1012,11 @@ vendor/lib64/libladder.so
 # Media
 vendor/bin/vpud
 vendor/etc/init/vpud.rc
+vendor/etc/media_codecs_performance.xml
+vendor/etc/media_profiles_V1_0.xml
+vendor/etc/mtk_platform_codecs_config.xml
+vendor/etc/seccomp_policy/android.hardware.media.c2@1.2-extended-seccomp-policy
+vendor/etc/seccomp_policy/android.hardware.media.c2@1.2-mediatek-seccomp-policy
 vendor/lib/AV1SecureVdecCA.so
 vendor/lib/AVCSecureVdecCA.so
 vendor/lib/HEVCSecureVdecCA.so
@@ -1164,6 +1173,9 @@ vendor/etc/init/gsm0710muxd.rc
 vendor/etc/init/init.cccimdinit.rc
 vendor/etc/init/init.cccirpcd.rc
 vendor/etc/init/mtkrild.rc
+vendor/etc/rsc/default/ro.prop
+vendor/etc/rsc/global/ro.prop
+vendor/etc/rsc/india/ro.prop
 vendor/etc/special_pws_channel.xml
 vendor/etc/vendor-apns-conf.xml
 vendor/etc/virtual-spn-conf-by-efgid1.xml
@@ -1350,7 +1362,9 @@ vendor/etc/init/init.gps_drv.rc
 vendor/etc/init/init.wlan_drv.rc
 
 # Wi-Fi
+vendor/etc/wifi/p2p_supplicant_overlay.conf
 vendor/etc/wifi/passpointProfile.conf
+vendor/etc/wifi/wpa_supplicant_overlay.conf
 vendor/firmware/wifi.cfg
 vendor/lib64/libwapi.so
 
