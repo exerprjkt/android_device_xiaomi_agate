@@ -190,6 +190,7 @@ ENABLE_VENDOR_RIL_SERVICE := true
 $(call inherit-product, hardware/mediatek/overlay/mssi.mk)
 
 PRODUCT_PACKAGES += \
+    CarrierConfigOverlayAgate \
     SettingsResOverlayAgate \
     SettingsProviderResOverlayAgate \
     SystemUIOverlayAgate \
