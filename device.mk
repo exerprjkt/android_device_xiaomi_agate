@@ -191,6 +191,12 @@ PRODUCT_COPY_FILES += \
 PRODUCT_COPY_FILES += \
     $(call find-copy-subdir-files,*,$(LOCAL_PATH)/configs/media,$(TARGET_COPY_OUT_VENDOR)/etc)
 
+# Platform
+TARGET_BOARD_PLATFORM := mt6893
+
+# RIL
+ENABLE_VENDOR_RIL_SERVICE := true
+
 # Overlays
 $(call inherit-product, hardware/mediatek/overlay/mssi.mk)
 
