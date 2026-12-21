@@ -51,4 +51,4 @@ vendor.af.threshold.src_and_effect_count=5
 vendor.mtk_thumbnail_optimization=true
 
 # BPF
-ro.bpf.kver_override=5.10.239
+ro.bpf.kver_override=5.15.239
