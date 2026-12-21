@@ -10,11 +10,11 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 # Inherit from agate device
 $(call inherit-product, device/xiaomi/agate/device.mk)
 
-# Inherit some common Lineage stuff.
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+# Inherit some common PixelOS stuff.
+$(call inherit-product, vendor/custom/config/common_full_phone.mk)
 
 PRODUCT_DEVICE := agate
-PRODUCT_NAME := lineage_agate
+PRODUCT_NAME := custom_agate
 PRODUCT_BRAND := Xiaomi
 PRODUCT_MODEL := 21081111RG
 PRODUCT_SYSTEM_NAME := amber
