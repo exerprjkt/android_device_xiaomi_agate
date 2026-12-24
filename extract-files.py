@@ -58,7 +58,8 @@ blob_fixups: blob_fixups_user_type = {
         .regex_replace('1.1', '1.2'),
 
     'vendor/bin/hw/camerahalserver': blob_fixup()
-        .binary_regex_replace(b'/system/lib64', b'/vendor/lib64'),
+        .binary_regex_replace(b'/system/lib64', b'/vendor/lib64')
+        .remove_needed('libudf.so'),
 
     'vendor/lib64/libmtkcam_featurepolicy.so': blob_fixup()
         .binary_regex_replace(b'\xE8\x87\x40\xB9', b'\x28\x02\x80\x52'),
